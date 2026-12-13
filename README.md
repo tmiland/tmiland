@@ -18,9 +18,9 @@
 
 #### 📢 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Gopher Wood: Fir Wins the 150-Day Noah’s Ark Float Test](https://tmiland.com/gopher-wood-fir-noahs-ark/)
 - [Qwen4-35B-A3B on 2× RX 9070 XT: A Practical llama.cpp Tuning Guide](https://tmiland.com/qwen4-35b-a3b-rx-9070-xt-llama-cpp-tuning/)
 - [Build your own Telegram Android fork — and skip the paid SMS login](https://tmiland.com/telegram-android-fork-own-api-id/)
 - [nginx-installer 2.0: verified modules, named bundles, and fewer sharp edges](https://tmiland.com/nginx-installer-2/)
 - [Optimized Linux kernels on Debian: profiles, CachyOS BORE, and boot verification](https://tmiland.com/kernel-installer-optimized-profiles/)
-- [fancontrol-gui 1.0.0: the fancontrol GUI is back, on Qt6/KF6](https://tmiland.com/fancontrol-gui-1-0-0/)
 <!-- BLOG-POST-LIST:END -->
